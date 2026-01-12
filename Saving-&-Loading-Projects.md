@@ -31,8 +31,6 @@ If you want to start from scratch without reloading the page:
 2.  The canvas will be cleared, and all nodes will be removed.
 
 ## Sample Topologies
-The repository includes a collection of pre-designed network layouts to help you get started quickly.
+The repository includes a collection of pre-designed network layouts to help you get started quickly. To use them, simply download the `.yaml` and use the **File > Open...** feature in the simulator.
 
 **[Browse Sample Layouts](https://gicap-ubu.github.io/iot-sim/resources/topologies/)**
-
-To use them, simply download the `.yaml` and use the **File > Open...** feature in the simulator.
