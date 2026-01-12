@@ -1,27 +1,30 @@
-Commands are the primary way to generate **Benign Traffic** in IoT-Sim. They simulate standard network operations, allowing you to test connectivity between nodes and verify that the network is functioning correctly before launching attacks.
+Commands are the primary way to generate **Benign Traffic** in IoT-Sim. They simulate standard network operations, allowing you to test connectivity and generate baseline datasets before launching attacks.
 
-## How to Send a Command
+## Accessing the Network Traffic Panel
+1.  **Select a Node:** Click on any node (Router, Device, or Computer) on the canvas.
+2.  **Open the Network Traffic Tab:** In the side panel, click on the tab labeled **"Network Traffic"**.
 
-Sending a command is a simple process done through the context menu of any node.
-
-### 1. Open the Network Traffic Menu
-1.  **Right-click** on the node you want to act as the **Source** (Sender). This can be a Router or any Device.
-2.  Select **"Network Traffic"** from the pop-up menu.
-3.  The **Properties Panel** will open on the right side of the screen, automatically switching to the traffic tab.
-
-### 2. Configure the Command
-In the right panel, you will find the configuration form. Set the following parameters:
+## Configuring a Command
+The panel allows you to customize the command using functions from loaded libraries.
 
 | Parameter | Description |
 | :--- | :--- |
-| **Command** | The specific function to execute. The list will display default commands or custom commands from any external library you have imported. |
-| **Target** | The destination node(s). Select an IP address from the dropdown list. Depending on the command type, you may be able to select **one or more** targets. |
+| **Command** | Choose the specific function to execute (e.g., `cmd_ping`, `cmd_read_sensor`). |
+| **Target** | Select the IP address of the destination node or targets. |
 
-### 3. Execute
-Once configured, click the **"Execute"** button at the bottom of the panel.
+## Execution & Control
 
-## What Happens Next?
-Immediately after clicking "Execute":
+### Sending the Command
+Click the **"Execute"** button at the bottom of the panel.
 
-1.  **Visual Feedback:** You will see **black dashes** (packets) appearing on the connection line, moving from the Source node towards the Target node.
-2.  **Console Logs:** If you open the Developer Tools (`F12`), you can see the detailed log of the packet creation and delivery.
+**What to expect:**
+* **Discrete Traffic:** Unlike attacks, commands usually generate a specific number of packets (request/response).
+* **Visual Feedback:** You will see black dashes moving from the source to the target.
+* **Response:** If the target has an active Interceptor, you may see return traffic.
+
+## Using Custom Commands
+IoT-Sim is extensible. If the standard commands are not enough, you can write your own JavaScript command functions (see **[[API: Creating Commands]]** and **[[API: Creating Interceptors]]**) and import them.
+
+1.  Write your script.
+2.  Import it via **File > Import External Library**.
+3.  In the **Network Traffic** panel, your custom command will appear in the list.
