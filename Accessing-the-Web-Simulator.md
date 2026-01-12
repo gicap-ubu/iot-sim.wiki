@@ -1,5 +1,3 @@
-# Accessing the Web Simulator
-
 IoT-Sim is deployed as a static web application, allowing you to run simulations directly from your browser without local installation.
 
 ## Launch the Application
