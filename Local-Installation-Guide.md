@@ -14,10 +14,10 @@ The simulator is a Single Page Application (SPA) built with Angular.
 ### Prerequisites
 * **Node.js**: Version >=20.19.0.
 * **Angular CLI**: Install globally via npm (Version 21+ recommended):
-  ```bash
-  npm install -g @angular/cli@21
-  ```
-  > You can also use `@latest` to get the most recent version.
+    ```bash
+    npm install -g @angular/cli@21
+    ```
+    > You can also use `@latest` to get the most recent version.
 
 ### Install Dependencies
 ```bash
