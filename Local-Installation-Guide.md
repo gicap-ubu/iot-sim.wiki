@@ -4,7 +4,7 @@ This guide details how to set up the development environment for **IoT-Sim**.
 First, clone the source code from GitHub to your local machine:
 
 ```bash
-git clone [https://github.com/gicap-ubu/iot-sim.git](https://github.com/gicap-ubu/iot-sim.git)
+git clone https://github.com/gicap-ubu/iot-sim.git
 cd iot-sim
 ```
 
