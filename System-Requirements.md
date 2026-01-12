@@ -26,6 +26,7 @@ If you want to clone the repository, run the simulator locally, or contribute to
     ```bash
     npm install -g @angular/cli@21
     ```
+    > You can also use @latest to get the most recent version.
 * **Project Dependencies:** Installed via npm inside the project folder:
     ```bash
     npm install
