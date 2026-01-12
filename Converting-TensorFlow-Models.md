@@ -47,6 +47,7 @@ Create a ZIP file containing exactly these elements at the root (not inside a su
 2. Go to **File > Import Models**.
 3. Select your `.zip` file.
 
+
 **Naming Convention**
 
 The name that appears in the Cyber Shield selection menu will be the Name given to the model during its creation/conversion. Ensure your model has a descriptive name before converting it.
