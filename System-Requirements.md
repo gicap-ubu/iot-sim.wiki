@@ -2,7 +2,7 @@
 
 Depending on how you intend to use **IoT-Sim**, the requirements vary. Please check the section that matches your needs.
 
-## For End Users (Web Simulator)
+## For End Users
 To design networks and run simulations using the web interface, the requirements are minimal.
 
 ### Basic Usage
