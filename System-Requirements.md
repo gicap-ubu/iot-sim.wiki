@@ -1,5 +1,3 @@
-# System Requirements
-
 Depending on how you intend to use **IoT-Sim**, the requirements vary. Please check the section that matches your needs.
 
 ## For End Users
