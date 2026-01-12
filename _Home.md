@@ -3,9 +3,7 @@
 **IoT-Sim** is a web-based simulation tool developed at the **University of Burgos (UBU)**. It is designed to model Internet of Things (IoT) environments, simulate network traffic, and test **Attack Detection** models using Artificial Intelligence.
 
 ## Launch the Simulator
-You do not need to install any software to use the core features. Access the simulator directly in your browser:
-
-👉 **[Open IoT-Sim Web](https://gicap-ubu.github.io/iot-sim/)**
+You do not need to install any software to use the core features. Access the simulator directly in your browser: **[Open IoT-Sim Web](https://gicap-ubu.github.io/iot-sim/)**
 
 ## Key Features
 * **Visual Topology Design:** Create networks by dragging and dropping Routers and IoT Devices on a canvas.
