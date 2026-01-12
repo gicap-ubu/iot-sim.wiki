@@ -25,7 +25,7 @@ Click the **"Launch attack"** button at the bottom of the panel.
 * **Network Congestion:** If the intensity exceeds the connection's bandwidth, packets may start queuing or dropping.
 
 ## Using Custom Attacks
-IoT-Sim is extensible. If the standard attacks are not enough, you can write your own JavaScript attack vectors (see **[[Advanced Scripting]]**) and import them.
+IoT-Sim is extensible. If the standard attacks are not enough, you can write your own JavaScript attack vectors (see **[[API: Creating Attacks]]**) and import them.
 
 1.  Write your script.
 2.  Import it via **File > Import External Library**.
