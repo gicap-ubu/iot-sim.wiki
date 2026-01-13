@@ -4,7 +4,7 @@ Unlike attacks (which run continuously), a Command is a **discrete event**. It r
 
 ## The Function Structure
 
-To create a valid command, you must define a function that accepts two arguments and returns an array of packets.
+To create a valid command, you must define a function that accepts two arguments.
 
 ```javascript
 /**
