@@ -12,7 +12,7 @@ To create a valid command, you must define a function that accepts two arguments
  * @param {string | ...string} target(s) - IP address(es) of the target(s) device(s)
  * @returns {void}
  */
-function cmd_my_custom_action(self, target) {
+function cmd_my_custom_action(self, target | ...targets) {
     // Logic to build packets...
 }
 ```
