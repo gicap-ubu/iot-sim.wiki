@@ -45,4 +45,3 @@
 ### Source Code
 * [[Directory Structure]]
 * [[Contributing]]
-* [[Javadocs]]
